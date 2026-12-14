@@ -1,2 +1,0 @@
-int mipmap ic_launcher 0x7f010000
-int xml method 0x7f020000
