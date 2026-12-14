@@ -1,4 +1,4 @@
-package com.example.cryptokb
+package io.github.nnoonlight.mpgpl
 
 import android.content.ClipboardManager
 import android.content.Intent

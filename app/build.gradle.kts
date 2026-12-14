@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.cryptokb"
+    namespace = "io.github.nnoonlight.mpgpl"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.cryptokb"
+        applicationId = "io.github.nnoonlight.mpgpl"
         minSdk = 30          // combined biometric + device-credential unlock needs API 30
         targetSdk = 34
         versionCode = 1

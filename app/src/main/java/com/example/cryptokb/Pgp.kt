@@ -1,4 +1,4 @@
-package com.example.cryptokb
+package io.github.nnoonlight.mpgpl
 
 import android.app.KeyguardManager
 import android.content.Context

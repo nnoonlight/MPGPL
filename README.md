@@ -1,4 +1,4 @@
-# CryptoKB (OpenPGP, locked)
+# MPGPL (OpenPGP, locked)
 
 PGP-encrypted messaging over ANY chat app, from a keyboard.
 
@@ -7,9 +7,9 @@ PGP-encrypted messaging over ANY chat app, from a keyboard.
 2. Run on Android 11+ (minSdk 30). The phone MUST have a screen lock (PIN/pattern/password).
 
 ## Use
-1. Open CryptoKB, tap "Create key" (you'll be asked to unlock), enable + select the keyboard.
+1. Open MPGPL, tap "Create key" (you'll be asked to unlock), enable + select the keyboard.
 2. Share your public key; add your friend's under Contacts; compare fingerprints in person / by voice.
-3. In any chat: switch to CryptoKB, type, press Encrypt -> PGP MESSAGE block; send it.
+3. In any chat: switch to MPGPL, type, press Encrypt -> PGP MESSAGE block; send it.
 4. Copy a received PGP message -> press Read (the 🔒/🔓 key shows lock state).
 
 ## Lock model

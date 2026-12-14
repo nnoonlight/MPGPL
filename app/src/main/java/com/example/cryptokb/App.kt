@@ -1,4 +1,4 @@
-package com.example.cryptokb
+package io.github.nnoonlight.mpgpl
 
 import android.app.Application
 import android.content.BroadcastReceiver

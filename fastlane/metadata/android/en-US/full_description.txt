@@ -1,0 +1,16 @@
+MPGPL brings OpenPGP encryption and decryption directly to your Android keyboard.
+
+Features:
+- Encrypt messages before sending them in any chat app.
+- Decrypt received OpenPGP messages while typing.
+- Manage public keys and contacts.
+- Protect private keys using Android Keystore and device authentication.
+- No Internet permission. Your messages and keys stay on your device.
+
+WORK IN PROGRESS:
+MPGPL is currently under active development. Bugs, unexpected behavior, incomplete features, and compatibility issues are expected. Features may change or break between releases.
+
+Please report bugs and share feedback:
+https://github.com/nnoonlight/MPGPL
+
+Requires Android 11 or newer.
