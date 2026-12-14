@@ -1,0 +1,7 @@
+com.example.cryptokb.app-pngs-0 /home/someone/Downloads/CryptoKB/app/build/generated/res/pngs/debug
+com.example.cryptokb.app-resValues-1 /home/someone/Downloads/CryptoKB/app/build/generated/res/resValues/debug
+com.example.cryptokb.app-packageDebugResources-2 /home/someone/Downloads/CryptoKB/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.cryptokb.app-packageDebugResources-3 /home/someone/Downloads/CryptoKB/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.cryptokb.app-debug-4 /home/someone/Downloads/CryptoKB/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.cryptokb.app-debug-5 /home/someone/Downloads/CryptoKB/app/src/debug/res
+com.example.cryptokb.app-main-6 /home/someone/Downloads/CryptoKB/app/src/main/res

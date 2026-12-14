@@ -1,0 +1,2 @@
+com.example.cryptokb:xml/method = 0x7f020000
+com.example.cryptokb:mipmap/ic_launcher = 0x7f010000

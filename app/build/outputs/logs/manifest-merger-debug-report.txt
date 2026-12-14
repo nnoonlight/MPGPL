@@ -1,0 +1,97 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:2:1-43:12
+INJECTED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:2:1-43:12
+INJECTED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:2:1-43:12
+INJECTED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:2:1-43:12
+	package
+		INJECTED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.USE_BIOMETRIC
+ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:4:5-72
+	android:name
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:4:22-69
+application
+ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:7:5-42:19
+INJECTED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:7:5-42:19
+	android:extractNativeLibs
+		INJECTED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml
+	android:label
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:10:9-30
+	android:roundIcon
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:12:9-48
+	android:icon
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:11:9-43
+	android:allowBackup
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:9:9-36
+	android:theme
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:13:9-68
+	android:name
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:8:9-28
+activity#com.example.cryptokb.MainActivity
+ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:15:9-20:20
+	android:exported
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:15:48-71
+	android:name
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:15:19-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:16:13-19:29
+action#android.intent.action.MAIN
+ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:17:17-69
+	android:name
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:17:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:18:17-77
+	android:name
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:18:27-74
+activity#com.example.cryptokb.UnlockActivity
+ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:23:9-28:75
+	android:excludeFromRecents
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:26:13-46
+	android:exported
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:25:13-37
+	android:theme
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:28:13-72
+	android:taskAffinity
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:27:13-36
+	android:name
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:24:13-43
+service#com.example.cryptokb.CryptoIME
+ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:30:9-41:19
+	android:label
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:32:13-34
+	android:exported
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:35:13-36
+	android:roundIcon
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:34:9-48
+	android:permission
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:36:13-70
+	android:icon
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:33:9-43
+	android:name
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:31:13-38
+intent-filter#action:name:android.view.InputMethod
+ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:37:13-39:29
+action#android.view.InputMethod
+ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:38:17-67
+	android:name
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:38:25-64
+meta-data#android.view.im
+ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:40:13-88
+	android:resource
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:40:55-85
+	android:name
+		ADDED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml:40:24-54
+uses-sdk
+INJECTED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml
+INJECTED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/someone/Downloads/CryptoKB/app/src/main/AndroidManifest.xml
